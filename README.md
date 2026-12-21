@@ -10,45 +10,25 @@
   <img src="assets/fluxo.svg" width="100%" alt="Ideia, plano, criação, revisão e publicação">
 </p>
 
+Cada projeto segue um caminho claro, com revisão antes de chegar ao público.
+
+<p align="center">
+  <img src="assets/fluxo.svg" width="100%" alt="Ideia, plano, criação, revisão e publicação">
+</p>
+
 ## O que fazemos
 
-<sub>Clique para abrir.</sub>
+**📱 Social media**<br>
+Planejamos o mês, escrevemos as legendas e publicamos. Sua marca presente com constância e voz própria.
 
-<details>
-<summary><b>📱 Social media</b></summary>
-<br>
+**🎬 Vídeos e Reels**<br>
+Do roteiro à edição final, vídeos feitos para prender a atenção já nos primeiros segundos.
 
-Planejamento mensal, pautas, legendas e publicação.
-</details>
+**🎨 Design**<br>
+Posts, carrosséis, stories e materiais gráficos com a identidade de cada marca.
 
-<details>
-<summary><b>🎬 Vídeos e Reels</b></summary>
-<br>
+**🌐 Sites**<br>
+Sites e landing pages criados, publicados e revisados para facilitar o contato e a venda.
 
-Roteiro, produção e edição.
-</details>
-
-<details>
-<summary><b>🎨 Design</b></summary>
-<br>
-
-Posts, carrosséis, stories e materiais gráficos.
-</details>
-
-<details>
-<summary><b>🌐 Sites</b></summary>
-<br>
-
-Criação, publicação e auditoria de sites e landing pages.
-</details>
-
-<details>
-<summary><b>📈 Tráfego pago e relatórios</b></summary>
-<br>
-
-Campanhas em Meta Ads e Google Ads, com acompanhamento mensal de resultados.
-</details>
-
-## Gente e IA, juntas
-
-Um time de agentes de IA apoia a nossa equipe no dia a dia. A tecnologia agiliza a produção; **as decisões e aprovações continuam com pessoas.**
+**📈 Tráfego pago e relatórios**<br>
+Campanhas em Meta Ads e Google Ads, com relatório mensal para acompanhar o que está funcionando.
