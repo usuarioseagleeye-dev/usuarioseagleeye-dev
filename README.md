@@ -2,13 +2,9 @@
   <img src="assets/banner.svg" width="100%" alt="Eagle Eye Produções: social media, vídeos, design, sites e tráfego pago">
 </p>
 
-<h3 align="center">Conteúdo e marketing digital com visão de águia 🦅</h3>
+<h3 align="center">Conteúdo que faz marcas serem vistas 🦅</h3>
 
 ## Da ideia ao ar
-
-<p align="center">
-  <img src="assets/fluxo.svg" width="100%" alt="Ideia, plano, criação, revisão e publicação">
-</p>
 
 Cada projeto segue um caminho claro, com revisão antes de chegar ao público.
 
